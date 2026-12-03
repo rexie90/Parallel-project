@@ -1,0 +1,112 @@
+=== EvidenceLockerV1 (NO synchronization) ===
+Investigators=6, rounds each=5, items=3, check->act window=2 ms, use=3 ms
+[Investigator-4] round 1: checked out E-02 (DNA sample)
+[Investigator-6] round 1: checked out E-01 (Weapon)
+[Investigator-5] round 1: checked out E-03 (Fingerprint card)
+!! ANOMALY [double checkout] E-03 (Fingerprint card) held by 2 investigators at once: [Investigator-5, Investigator-2]  <- detected by Investigator-2
+[Investigator-2] round 1: checked out E-03 (Fingerprint card)
+!! ANOMALY [double checkout] E-02 (DNA sample) held by 2 investigators at once: [Investigator-4, Investigator-1]  <- detected by Investigator-1
+[Investigator-1] round 1: checked out E-02 (DNA sample)
+!! ANOMALY [double checkout] E-01 (Weapon) held by 2 investigators at once: [Investigator-6, Investigator-3]  <- detected by Investigator-3
+[Investigator-3] round 1: checked out E-01 (Weapon)
+[Investigator-5] round 1: returned E-03
+[Investigator-3] round 1: returned E-01
+[Investigator-4] round 1: returned E-02
+!! ANOMALY [wrong holder] E-03 record says holder=null but Investigator-2 is returning it
+!! ANOMALY [wrong holder] E-02 record says holder=null but Investigator-1 is returning it
+[Investigator-1] round 1: returned E-02
+[Investigator-2] round 1: returned E-03
+!! ANOMALY [wrong holder] E-01 record says holder=Investigator-3 but Investigator-6 is returning it
+[Investigator-6] round 1: returned E-01
+[Investigator-5] round 2: checked out E-01 (Weapon)
+[Investigator-3] round 2: checked out E-02 (DNA sample)
+[Investigator-4] round 2: checked out E-03 (Fingerprint card)
+!! ANOMALY [double checkout] E-01 (Weapon) held by 2 investigators at once: [Investigator-5, Investigator-2]  <- detected by Investigator-2
+!! ANOMALY [double checkout] E-02 (DNA sample) held by 2 investigators at once: [Investigator-6, Investigator-3]  <- detected by Investigator-6
+!! ANOMALY [double checkout] E-03 (Fingerprint card) held by 2 investigators at once: [Investigator-4, Investigator-1]  <- detected by Investigator-1
+[Investigator-2] round 2: checked out E-01 (Weapon)
+[Investigator-6] round 2: checked out E-02 (DNA sample)
+[Investigator-1] round 2: checked out E-03 (Fingerprint card)
+!! ANOMALY [wrong holder] E-01 record says holder=Investigator-2 but Investigator-5 is returning it
+[Investigator-5] round 2: returned E-01
+!! ANOMALY [wrong holder] E-03 record says holder=Investigator-1 but Investigator-4 is returning it
+!! ANOMALY [wrong holder] E-02 record says holder=Investigator-6 but Investigator-3 is returning it
+[Investigator-6] round 2: returned E-02
+!! ANOMALY [wrong holder] E-01 record says holder=null but Investigator-2 is returning it
+[Investigator-2] round 2: returned E-01
+[Investigator-4] round 2: returned E-03
+!! ANOMALY [wrong holder] E-03 record says holder=null but Investigator-1 is returning it
+[Investigator-1] round 2: returned E-03
+[Investigator-3] round 2: returned E-02
+[Investigator-6] round 3: checked out E-03 (Fingerprint card)
+[Investigator-4] round 3: checked out E-01 (Weapon)
+!! ANOMALY [double checkout] E-01 (Weapon) held by 2 investigators at once: [Investigator-4, Investigator-1]  <- detected by Investigator-1
+[Investigator-2] round 3: checked out E-02 (DNA sample)
+[Investigator-1] round 3: checked out E-01 (Weapon)
+!! ANOMALY [double checkout] E-03 (Fingerprint card) held by 2 investigators at once: [Investigator-6, Investigator-3]  <- detected by Investigator-3
+[Investigator-3] round 3: checked out E-03 (Fingerprint card)
+!! ANOMALY [double checkout] E-02 (DNA sample) held by 2 investigators at once: [Investigator-5, Investigator-2]  <- detected by Investigator-5
+[Investigator-5] round 3: checked out E-02 (DNA sample)
+!! ANOMALY [wrong holder] E-01 record says holder=Investigator-1 but Investigator-4 is returning it
+[Investigator-3] round 3: returned E-03
+!! ANOMALY [wrong holder] E-03 record says holder=Investigator-3 but Investigator-6 is returning it
+[Investigator-1] round 3: returned E-01
+[Investigator-4] round 3: returned E-01
+!! ANOMALY [wrong holder] E-02 record says holder=Investigator-5 but Investigator-2 is returning it
+[Investigator-6] round 3: returned E-03
+[Investigator-2] round 3: returned E-02
+!! ANOMALY [wrong holder] E-02 record says holder=null but Investigator-5 is returning it
+[Investigator-5] round 3: returned E-02
+!! ANOMALY [double checkout] E-01 (Weapon) held by 2 investigators at once: [Investigator-6, Investigator-3]  <- detected by Investigator-3
+[Investigator-6] round 4: checked out E-01 (Weapon)
+[Investigator-2] round 4: checked out E-03 (Fingerprint card)
+[Investigator-3] round 4: checked out E-01 (Weapon)
+[Investigator-1] round 4: checked out E-02 (DNA sample)
+!! ANOMALY [double checkout] E-02 (DNA sample) held by 2 investigators at once: [Investigator-4, Investigator-1]  <- detected by Investigator-4
+!! ANOMALY [double checkout] E-03 (Fingerprint card) held by 2 investigators at once: [Investigator-5, Investigator-2]  <- detected by Investigator-5
+[Investigator-5] round 4: checked out E-03 (Fingerprint card)
+[Investigator-4] round 4: checked out E-02 (DNA sample)
+!! ANOMALY [wrong holder] E-01 record says holder=Investigator-6 but Investigator-3 is returning it
+[Investigator-6] round 4: returned E-01
+!! ANOMALY [wrong holder] E-03 record says holder=Investigator-5 but Investigator-2 is returning it
+[Investigator-2] round 4: returned E-03
+[Investigator-3] round 4: returned E-01
+!! ANOMALY [wrong holder] E-02 record says holder=Investigator-4 but Investigator-1 is returning it
+!! ANOMALY [wrong holder] E-03 record says holder=null but Investigator-5 is returning it
+[Investigator-1] round 4: returned E-02
+[Investigator-2] round 5: checked out E-01 (Weapon)
+[Investigator-5] round 4: returned E-03
+!! ANOMALY [wrong holder] E-02 record says holder=null but Investigator-4 is returning it
+[Investigator-4] round 4: returned E-02
+[Investigator-3] round 5: checked out E-02 (DNA sample)
+[Investigator-4] round 5: checked out E-03 (Fingerprint card)
+!! ANOMALY [double checkout] E-02 (DNA sample) held by 2 investigators at once: [Investigator-6, Investigator-3]  <- detected by Investigator-6
+!! ANOMALY [double checkout] E-03 (Fingerprint card) held by 2 investigators at once: [Investigator-4, Investigator-1]  <- detected by Investigator-1
+[Investigator-1] round 5: checked out E-03 (Fingerprint card)
+[Investigator-6] round 5: checked out E-02 (DNA sample)
+[Investigator-2] round 5: returned E-01
+!! ANOMALY [wrong holder] E-02 record says holder=Investigator-6 but Investigator-3 is returning it
+!! ANOMALY [wrong holder] E-03 record says holder=Investigator-1 but Investigator-4 is returning it
+[Investigator-6] round 5: returned E-02
+[Investigator-3] round 5: returned E-02
+[Investigator-4] round 5: returned E-03
+!! ANOMALY [wrong holder] E-03 record says holder=null but Investigator-1 is returning it
+[Investigator-1] round 5: returned E-03
+[Investigator-5] round 5: checked out E-01 (Weapon)
+[Investigator-5] round 5: returned E-01
+
+===== SUMMARY: EvidenceLockerV1 (NO synchronization) =====
+E-01 Weapon: custody entries written=20, found=20, chain breaks=9, last entry=IN by Investigator-5, final status=AVAILABLE, holder=null
+     first log entries: [OUT by Investigator-6, OUT by Investigator-3, IN by Investigator-3, IN by Investigator-6, OUT by Investigator-5, OUT by Investigator-2]
+E-02 DNA sample: custody entries written=20, found=20, chain breaks=13, last entry=IN by Investigator-3, final status=AVAILABLE, holder=null
+     first log entries: [OUT by Investigator-4, OUT by Investigator-1, IN by Investigator-4, IN by Investigator-1, OUT by Investigator-3, OUT by Investigator-6]
+E-03 Fingerprint card: custody entries written=20, found=20, chain breaks=13, last entry=IN by Investigator-1, final status=AVAILABLE, holder=null
+     first log entries: [OUT by Investigator-2, OUT by Investigator-5, IN by Investigator-5, IN by Investigator-2, OUT by Investigator-4, OUT by Investigator-1]
+Successful checkouts: 30 (expected 30)
+Refused checkouts (item taken, retried): 7
+[A1] Same item held by 2+ investigators at once: 14
+[A2] Custody record showed the wrong holder at return: 20
+[A3] Custody entries: expected 60, found 60 -> lost 0 (log write exceptions: 0)
+[A4] Chain-of-custody breaks (OUT/IN out of order): 35
+TOTAL ANOMALIES: 69  (A1-A4 overlap: one double checkout also causes A2/A4 entries)
+RESULT: RACE CONDITION DETECTED - chain of custody is not reliable.
