@@ -40,7 +40,7 @@ A — Evidence Locker (غرفة حفظ الأدلة الجنائية)
 Threads: investigators checking out and returning evidence (weapon, DNA sample) concurrently.
 Shared: each evidence item (status / current holder) and its Chain of Custody log.
 V1 problem: two investigators check out the same item; custody log corrupted so the last holder is lost/wrong (in reality this can get evidence thrown out in court).
-V2 fix: ReentrantLock, one per evidence item.
+V2 fix: Semaphore, one Semaphore(1) per evidence item used as a mutex (grab() = acquire(), release() = release()), as in LAB10 Dining Philosophers.
 B — Operating Rooms & Surgeons (غرف العمليات والجراحين)
 Threads: surgeries, each needing one room and one surgeon at the same time.
 Shared: rooms and surgeons.
@@ -48,12 +48,14 @@ V1 problem: double booking of a room or surgeon.
 Naive sync problem: Deadlock: surgery 1 holds room, waits for surgeon; surgery 2 holds surgeon, waits for room.
 V2 fix: synchronized with a fixed global lock order. Shows deadlock as well as race conditions.
 4. Task division
-Student	Task	Evidence
-1	Evidence V1 + cover page + Evidence scenario description	Code + screenshots of the same item checked out twice
-2	Evidence V2 (ReentrantLock) + implementation explanation, technique and why chosen	Code before/after with changes explained
-3	Operating Rooms V1 + scenario description	Code + double-booking screenshots
-4	Operating Rooms V2 (synchronized, fixed order) + implementation explanation + Deadlock explanation/fix	Code before/after + Deadlock explanation
-5	Testing & analysis of both: run all 4 many times, vary thread count and Thread.sleep(); Results & Comparison, Conclusion, report integration, contribution table	Test-case table + screenshots + before/after comparison
+Student	Name	Task	Evidence
+1	Retaj Alsakhri (رتاج الصخري)	Evidence V1 + cover page + Evidence scenario description + V1 explanation	Code + screenshots of the same item checked out twice
+2	Salam Hariri (سلام حريري)	Evidence V2 (Semaphore, as in LAB10) + implementation explanation, technique and why Semaphore	Code before/after with changes explained
+3	Remas Alahmadi (ريماس الأحمدي)	Operating Rooms V1 + scenario description + V1 explanation	Code + double-booking screenshots
+4	Remas Alfaqih (ريماس الفقيه)	Operating Rooms V2 (synchronized, fixed order) + deadlock demo + implementation explanation + Deadlock explanation/fix	Code before/after + Deadlock explanation
+5	Raghad Alsharif (رغد الشريف)	Testing & analysis of both: run all 4 many times, vary thread count and Thread.sleep(); Results & Comparison, Conclusion, report integration, contribution table	Test-case table + screenshots + before/after comparison
+
+Two students are named Remas: always write "Remas Alahmadi" and "Remas Alfaqih" in full.
 
 Each student writes her own individual section; Student 5 integrates, not writes them.
 
@@ -67,7 +69,7 @@ Each student writes her own individual section; Student 5 integrates, not writes
 [MINOR] Same JDK for all, file name = public class, same (or default) package, no external libraries.
 6. Technical checklist (apply to all code)
 6.1 Making V1's race visible
-Start all threads together (CountDownLatch start gate), not one by one.
+Start all threads together: start() every thread in one loop, then join() them all in a second loop; never start→join one by one. (CountDownLatch is not in the labs, so it is not used.)
 Widen the check→act window with a short Thread.sleep(); the report must say it widens an existing window, not creates the bug.
 Enough threads, several rounds.
 System.out.println is synchronized and slow, and heavy printing can hide the race. Also count anomalies and print a final summary.
@@ -75,8 +77,8 @@ Detect violations in code: e.g. "E-03 held by 2 investigators", "OR-1 double-boo
 join() all threads before printing totals.
 6.2 Correct V2
 Check and act in the same critical section; syncing only the setter is wrong. volatile/atomics alone don't fix compound check-then-act.
-lock.lock(); right before try { … } finally { lock.unlock(); }, never inside try, never without finally.
-Lock must be shared: a final field on the resource. A local new ReentrantLock() or synchronized(new Object()) protects nothing; check every time.
+mutex grab() (Semaphore acquire) right before try { … } finally { release(); }, never inside try, never without finally, so a permit is never lost or added twice.
+Lock must be shared: a final field on the resource. A local new Semaphore(1) or synchronized(new Object()) protects nothing; check every time.
 synchronized run() or syncing on the thread/Runnable protects nothing; lock the shared resource. No locking on String literals, boxed Integers or reassignable fields.
 Status change and its custody entry update atomically under the same lock.
 Define behaviour when an item is taken (refuse/retry, or wait via Condition/wait-notify), consistently and explained.
@@ -86,8 +88,8 @@ Keep critical sections short; if a lock is held for the whole surgery/checkout, 
 Explain via Coffman conditions (mutual exclusion, hold and wait, no preemption, circular wait); fixed ordering breaks circular wait.
 Global, deterministic order: room before surgeon, or by unique ID if multiple resources.
 Make the demo reproducible: sleep between the first and second lock.
-Demo must not hang: detect with ThreadMXBean.findDeadlockedThreads() in a monitor thread, print who holds/waits for what, System.exit; or join(timeout) + report. Daemon threads help.
-synchronized can't time out, so the fix is ordering; ReentrantLock.tryLock(timeout) is a valid alternative to mention.
+Demo must not hang: like LAB10's main loop, main checks every second whether all unfinished threads are stuck (Thread.getState() == BLOCKED on two checks in a row), prints who holds/waits for what, then System.exit. (ThreadMXBean is not in the labs, so it is not used.)
+synchronized can't time out, so the fix is ordering; Semaphore.tryAcquire(timeout) is a valid alternative to mention.
 Use the same model in V1 and V2: (a) lock = occupancy (nested synchronized held during surgery), or (b) short locked booking marks resources busy, surgery outside the lock, locked release.
 6.4 Every program
 
@@ -116,4 +118,4 @@ When writing code for a student, explain each sync line and what breaks without 
 Table credit and evidence must match who did the work.
 9. Naming
 
-EvidenceLockerV1.java, EvidenceLockerV2.java, OperatingRoomsV1.java, OperatingRoomsV2.java (java OperatingRoomsV2 = fixed; java OperatingRoomsV2 deadlock = naive-order demo). Code and comments in English.
+EvidenceLockerV1.java, EvidenceLockerV2.java (Semaphore per item, LAB10), OperatingRoomsV1.java, OperatingRoomsV2.java (synchronized, fixed order) (java OperatingRoomsV2 = fixed; java OperatingRoomsV2 deadlock = naive-order demo). Code and comments in English. Lab style only: Thread/Runnable, start/join/getName, Thread.sleep, synchronized, Semaphore, arrays, simple classes; no ReentrantLock, CountDownLatch, AtomicInteger, ThreadMXBean, ExecutorService, streams, lambdas or records.
