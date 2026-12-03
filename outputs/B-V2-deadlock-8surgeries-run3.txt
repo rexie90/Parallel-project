@@ -1,0 +1,7 @@
+=== OperatingRoomsV2 (NAIVE lock order - deadlock demo) ===
+Settings: surgeries=8, rounds=5, window sleep=2 ms
+
+DEADLOCK DETECTED: S1 holds OR-1 and waits for Dr. Ali; S2 holds Dr. Ali and waits for OR-1; S3 holds OR-2 and waits for Dr. Sara; S4 holds Dr. Sara and waits for OR-2; S5 holds nothing and waits for OR-1; S6 holds nothing and waits for Dr. Ali; S7 holds nothing and waits for OR-2; S8 holds nothing and waits for Dr. Sara
+Every unfinished surgery was BLOCKED on two checks 1000 ms apart. Each one waits for a lock that another blocked surgery holds (circular wait), so none of them can ever continue.
+RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+### exit code: 1 (added by tests/run_all_tests.sh)

@@ -1,0 +1,72 @@
+=== OperatingRoomsV1 (no synchronization) ===
+Settings: surgeries=4, rounds=5, window sleep=20 ms
+S3 booked OR-2 + Dr. Sara (round 1)
+S1 booked OR-1 + Dr. Ali (round 1)
+S4 booked OR-2 + Dr. Sara (round 1)
+S2 booked OR-1 + Dr. Ali (round 1)
+S3 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 used by S2 and S1
+S1 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 used by S4 and S3
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S4 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S2 was still using it
+S2 finished, freed OR-1 + Dr. Ali
+S4 finished, freed OR-2 + Dr. Sara
+S3 booked OR-2 + Dr. Sara (round 2)
+S1 booked OR-1 + Dr. Ali (round 2)
+S4 booked OR-2 + Dr. Sara (round 2)
+S2 booked OR-1 + Dr. Ali (round 2)
+DOUBLE BOOKING: OR-2 used by S3 and S4
+DOUBLE BOOKING: Dr. Sara used by S3 and S4
+S3 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 used by S1 and S2
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S1 was still using it
+S1 finished, freed OR-1 + Dr. Ali
+S2 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S4 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S4 was still using it
+S4 finished, freed OR-2 + Dr. Sara
+S1 booked OR-1 + Dr. Ali (round 3)
+S3 booked OR-2 + Dr. Sara (round 3)
+S2 booked OR-1 + Dr. Ali (round 3)
+S4 booked OR-2 + Dr. Sara (round 3)
+DOUBLE BOOKING: OR-1 used by S1 and S2
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S1 was still using it
+S1 finished, freed OR-1 + Dr. Ali
+S2 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 used by S3 and S4
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S3 finished, freed OR-2 + Dr. Sara
+S4 finished, freed OR-2 + Dr. Sara
+S1 booked OR-1 + Dr. Ali (round 4)
+S2 booked OR-1 + Dr. Ali (round 4)
+S4 booked OR-2 + Dr. Sara (round 4)
+S3 booked OR-2 + Dr. Sara (round 4)
+DOUBLE BOOKING: OR-1 used by S1 and S2
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S1 was still using it
+S1 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 used by S3 and S4
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S3 finished, freed OR-2 + Dr. Sara
+S4 finished, freed OR-2 + Dr. Sara
+S2 finished, freed OR-1 + Dr. Ali
+S1 booked OR-1 + Dr. Ali (round 5)
+S4 booked OR-2 + Dr. Sara (round 5)
+S3 booked OR-2 + Dr. Sara (round 5)
+S2 booked OR-1 + Dr. Ali (round 5)
+S4 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-2 was freed by another surgery while S3 was still using it
+DOUBLE BOOKING: OR-1 used by S1 and S2
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S1 was still using it
+S2 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S1 finished, freed OR-1 + Dr. Ali
+S3 finished, freed OR-2 + Dr. Sara
+
+===== SUMMARY: OperatingRoomsV1 (no synchronization) =====
+Settings: surgeries=4, rounds=5, window sleep=20 ms
+Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy)
+Double bookings: rooms=11, surgeons=11, total=22
+RESULT: PROBLEMS FOUND - 22 double bookings
+Program finished normally.
+### exit code: 0 (added by tests/run_all_tests.sh)

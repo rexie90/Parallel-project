@@ -1,0 +1,137 @@
+=== EvidenceLockerV2 (Semaphore per item) ===
+Settings: investigators=6, rounds=5, window sleep=2 ms
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-2 checked out Weapon (round 1)
+Inv-3 checked out DNA Sample (round 1)
+Inv-1 checked out Fingerprint Card (round 1)
+Inv-5 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-3 returned DNA Sample
+Inv-2 returned Weapon
+Inv-1 returned Fingerprint Card
+Inv-2 checked out DNA Sample (round 2)
+Inv-1 checked out Weapon (round 2)
+Inv-3 checked out Fingerprint Card (round 2)
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-2 returned DNA Sample
+Inv-3 returned Fingerprint Card
+Inv-1 returned Weapon
+Inv-5 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-2 checked out Fingerprint Card (round 3)
+Inv-3 checked out Weapon (round 3)
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-1 checked out DNA Sample (round 3)
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-3 returned Weapon
+Inv-3 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-2 returned Fingerprint Card
+Inv-1 returned DNA Sample
+Inv-5 checked out Weapon (round 1)
+Inv-2 refused: Weapon is checked out, will try again
+Inv-1 checked out Fingerprint Card (round 4)
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-3 checked out DNA Sample (round 4)
+Inv-2 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-5 returned Weapon
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-1 returned Fingerprint Card
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-3 returned DNA Sample
+Inv-1 checked out Weapon (round 5)
+Inv-2 refused: Weapon is checked out, will try again
+Inv-3 checked out Fingerprint Card (round 5)
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-5 checked out DNA Sample (round 2)
+Inv-2 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-1 returned Weapon
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-3 returned Fingerprint Card
+Inv-5 returned DNA Sample
+Inv-2 checked out Weapon (round 4)
+Inv-4 checked out Fingerprint Card (round 1)
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-6 checked out DNA Sample (round 1)
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-2 returned Weapon
+Inv-2 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-4 returned Fingerprint Card
+Inv-2 refused: DNA Sample is checked out, will try again
+Inv-6 returned DNA Sample
+Inv-4 checked out Weapon (round 2)
+Inv-5 checked out Fingerprint Card (round 3)
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-2 checked out DNA Sample (round 5)
+Inv-4 returned Weapon
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 returned Fingerprint Card
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-5 checked out Weapon (round 4)
+Inv-2 returned DNA Sample
+Inv-6 checked out Fingerprint Card (round 2)
+Inv-4 checked out DNA Sample (round 3)
+Inv-5 returned Weapon
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-6 returned Fingerprint Card
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-4 returned DNA Sample
+Inv-6 checked out Weapon (round 3)
+Inv-4 checked out Fingerprint Card (round 4)
+Inv-5 checked out DNA Sample (round 5)
+Inv-6 returned Weapon
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 returned Fingerprint Card
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-5 returned DNA Sample
+Inv-4 checked out Weapon (round 5)
+Inv-6 checked out DNA Sample (round 4)
+Inv-4 returned Weapon
+Inv-6 returned DNA Sample
+Inv-6 checked out Fingerprint Card (round 5)
+Inv-6 returned Fingerprint Card
+
+===== SUMMARY: EvidenceLockerV2 (Semaphore per item) =====
+Settings: investigators=6, rounds=5, window sleep=2 ms
+Checkouts: 30 successful (expected 30), 61 refused attempts (item was taken, retried)
+Conflicts (same item held by 2 investigators): 0
+Weapon: expected 20 custody entries, found 20, lost 0
+   first log entries: OUT Inv-2 | IN  Inv-2 | OUT Inv-1 | IN  Inv-1 | OUT Inv-3 | IN  Inv-3 | 
+DNA Sample: expected 20 custody entries, found 20, lost 0
+   first log entries: OUT Inv-3 | IN  Inv-3 | OUT Inv-2 | IN  Inv-2 | OUT Inv-1 | IN  Inv-1 | 
+Fingerprint Card: expected 20 custody entries, found 20, lost 0
+   first log entries: OUT Inv-1 | IN  Inv-1 | OUT Inv-3 | IN  Inv-3 | OUT Inv-2 | IN  Inv-2 | 
+Lost custody entries: 0
+RESULT: no problem appeared in this run
+### exit code: 0 (added by tests/run_all_tests.sh)

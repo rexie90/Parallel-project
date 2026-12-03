@@ -1,0 +1,62 @@
+=== OperatingRoomsV2 (synchronized, FIXED lock order) ===
+Settings: surgeries=4, rounds=5, window sleep=2 ms
+S1 booked OR-1 + Dr. Ali (round 1)
+S3 booked OR-2 + Dr. Sara (round 1)
+S4 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S1 finished, freed OR-1 + Dr. Ali
+S3 finished, freed OR-2 + Dr. Sara
+S1 booked OR-1 + Dr. Ali (round 2)
+S3 booked OR-2 + Dr. Sara (round 2)
+S2 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S1 finished, freed OR-1 + Dr. Ali
+S3 finished, freed OR-2 + Dr. Sara
+S3 booked OR-2 + Dr. Sara (round 3)
+S1 booked OR-1 + Dr. Ali (round 3)
+S2 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S3 finished, freed OR-2 + Dr. Sara
+S1 finished, freed OR-1 + Dr. Ali
+S3 booked OR-2 + Dr. Sara (round 4)
+S1 booked OR-1 + Dr. Ali (round 4)
+S4 waits: OR-2 or Dr. Sara is busy
+S3 finished, freed OR-2 + Dr. Sara
+S2 waits: OR-1 or Dr. Ali is busy
+S1 finished, freed OR-1 + Dr. Ali
+S3 booked OR-2 + Dr. Sara (round 5)
+S1 booked OR-1 + Dr. Ali (round 5)
+S4 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S3 finished, freed OR-2 + Dr. Sara
+S1 finished, freed OR-1 + Dr. Ali
+S2 booked OR-1 + Dr. Ali (round 1)
+S4 booked OR-2 + Dr. Sara (round 1)
+S2 finished, freed OR-1 + Dr. Ali
+S4 finished, freed OR-2 + Dr. Sara
+S4 booked OR-2 + Dr. Sara (round 2)
+S2 booked OR-1 + Dr. Ali (round 2)
+S4 finished, freed OR-2 + Dr. Sara
+S2 finished, freed OR-1 + Dr. Ali
+S4 booked OR-2 + Dr. Sara (round 3)
+S2 booked OR-1 + Dr. Ali (round 3)
+S4 finished, freed OR-2 + Dr. Sara
+S2 finished, freed OR-1 + Dr. Ali
+S4 booked OR-2 + Dr. Sara (round 4)
+S2 booked OR-1 + Dr. Ali (round 4)
+S2 finished, freed OR-1 + Dr. Ali
+S4 finished, freed OR-2 + Dr. Sara
+S2 booked OR-1 + Dr. Ali (round 5)
+S4 booked OR-2 + Dr. Sara (round 5)
+S2 finished, freed OR-1 + Dr. Ali
+S4 finished, freed OR-2 + Dr. Sara
+
+===== SUMMARY: OperatingRoomsV2 (synchronized, FIXED lock order) =====
+Settings: surgeries=4, rounds=5, window sleep=2 ms
+Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy)
+Double bookings: rooms=0, surgeons=0, total=0
+RESULT: no problem appeared in this run
+Program finished normally.
+### exit code: 0 (added by tests/run_all_tests.sh)

@@ -1,0 +1,195 @@
+=== EvidenceLockerV1 (no synchronization) ===
+Settings: investigators=12, rounds=5, window sleep=2 ms
+Inv-6 checked out DNA Sample (round 1)
+Inv-5 checked out Weapon (round 1)
+Inv-4 checked out Fingerprint Card (round 1)
+Inv-2 checked out Weapon (round 1)
+Inv-7 checked out Fingerprint Card (round 1)
+Inv-8 checked out Weapon (round 1)
+Inv-12 checked out DNA Sample (round 1)
+Inv-3 checked out DNA Sample (round 1)
+Inv-1 checked out Fingerprint Card (round 1)
+Inv-9 checked out DNA Sample (round 1)
+Inv-10 checked out Fingerprint Card (round 1)
+Inv-11 checked out Weapon (round 1)
+Inv-5 returned Weapon
+CONFLICT: DNA Sample record says nobody has it, but Inv-12 still has it
+Inv-12 returned DNA Sample
+CONFLICT: Weapon record says nobody has it, but Inv-2 still has it
+Inv-2 returned Weapon
+Inv-6 returned DNA Sample
+Inv-7 returned Fingerprint Card
+CONFLICT: Weapon record says nobody has it, but Inv-8 still has it
+Inv-8 returned Weapon
+CONFLICT: DNA Sample record says nobody has it, but Inv-3 still has it
+Inv-3 returned DNA Sample
+Inv-5 checked out DNA Sample (round 2)
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-1 still has it
+Inv-1 returned Fingerprint Card
+CONFLICT: DNA Sample record says nobody has it, but Inv-9 still has it
+Inv-9 returned DNA Sample
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-10 still has it
+Inv-10 returned Fingerprint Card
+CONFLICT: Weapon record says nobody has it, but Inv-11 still has it
+Inv-11 returned Weapon
+Inv-12 checked out Fingerprint Card (round 2)
+Inv-2 checked out DNA Sample (round 2)
+Inv-6 checked out Fingerprint Card (round 2)
+Inv-8 checked out DNA Sample (round 2)
+Inv-7 checked out Weapon (round 2)
+Inv-3 checked out Fingerprint Card (round 2)
+CONFLICT: Fingerprint Card held by Inv-4 and Inv-7 at the same time
+Inv-4 returned Fingerprint Card
+Inv-1 checked out Weapon (round 2)
+Inv-9 checked out Fingerprint Card (round 2)
+Inv-10 checked out Weapon (round 2)
+Inv-4 refused: Weapon is checked out, will try again
+Inv-11 checked out DNA Sample (round 2)
+Inv-4 refused: Weapon is checked out, will try again
+CONFLICT: DNA Sample held by Inv-5 and Inv-11 at the same time
+Inv-5 returned DNA Sample
+Inv-5 refused: Fingerprint Card is checked out, will try again
+CONFLICT: Fingerprint Card held by Inv-12 and Inv-9 at the same time
+Inv-12 returned Fingerprint Card
+Inv-12 refused: Weapon is checked out, will try again
+Inv-4 refused: Weapon is checked out, will try again
+CONFLICT: DNA Sample record says nobody has it, but Inv-2 still has it
+Inv-10 returned Weapon
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-9 still has it
+Inv-9 returned Fingerprint Card
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-6 still has it
+Inv-6 returned Fingerprint Card
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-3 still has it
+Inv-3 returned Fingerprint Card
+Inv-2 returned DNA Sample
+CONFLICT: Weapon record says nobody has it, but Inv-7 still has it
+Inv-7 returned Weapon
+CONFLICT: DNA Sample record says nobody has it, but Inv-8 still has it
+Inv-8 returned DNA Sample
+CONFLICT: Weapon record says nobody has it, but Inv-1 still has it
+Inv-1 returned Weapon
+CONFLICT: DNA Sample record says nobody has it, but Inv-11 still has it
+Inv-11 returned DNA Sample
+Inv-10 checked out DNA Sample (round 3)
+Inv-6 checked out Weapon (round 3)
+Inv-9 checked out Weapon (round 3)
+Inv-3 checked out Weapon (round 3)
+Inv-2 checked out Fingerprint Card (round 3)
+Inv-12 checked out Weapon (round 3)
+Inv-8 checked out Fingerprint Card (round 3)
+Inv-7 checked out DNA Sample (round 3)
+Inv-5 checked out Fingerprint Card (round 3)
+Inv-1 checked out DNA Sample (round 3)
+Inv-11 checked out Fingerprint Card (round 3)
+Inv-4 checked out Weapon (round 2)
+CONFLICT: Weapon held by Inv-6 and Inv-4 at the same time
+CONFLICT: Fingerprint Card held by Inv-5 and Inv-11 at the same time
+CONFLICT: DNA Sample held by Inv-10 and Inv-1 at the same time
+CONFLICT: Fingerprint Card held by Inv-2 and Inv-11 at the same time
+CONFLICT: Weapon held by Inv-9 and Inv-4 at the same time
+Inv-6 returned Weapon
+CONFLICT: Fingerprint Card held by Inv-8 and Inv-11 at the same time
+CONFLICT: DNA Sample held by Inv-7 and Inv-1 at the same time
+Inv-5 returned Fingerprint Card
+CONFLICT: Weapon record says nobody has it, but Inv-3 still has it
+CONFLICT: Weapon record says nobody has it, but Inv-12 still has it
+Inv-1 returned DNA Sample
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-11 still has it
+Inv-10 returned DNA Sample
+Inv-2 returned Fingerprint Card
+Inv-9 returned Weapon
+Inv-8 returned Fingerprint Card
+Inv-7 returned DNA Sample
+Inv-3 returned Weapon
+Inv-12 returned Weapon
+Inv-11 returned Fingerprint Card
+CONFLICT: Weapon record says nobody has it, but Inv-4 still has it
+Inv-4 returned Weapon
+Inv-5 checked out Weapon (round 4)
+Inv-6 checked out DNA Sample (round 4)
+Inv-1 checked out Fingerprint Card (round 4)
+Inv-2 checked out Weapon (round 4)
+Inv-12 checked out DNA Sample (round 4)
+Inv-9 checked out DNA Sample (round 4)
+Inv-7 checked out Fingerprint Card (round 4)
+Inv-10 checked out Fingerprint Card (round 4)
+Inv-8 checked out Weapon (round 4)
+Inv-3 checked out DNA Sample (round 4)
+Inv-4 checked out DNA Sample (round 3)
+Inv-11 checked out Weapon (round 4)
+CONFLICT: Fingerprint Card held by Inv-7 and Inv-10 at the same time
+CONFLICT: Weapon held by Inv-5 and Inv-11 at the same time
+Inv-4 returned DNA Sample
+CONFLICT: DNA Sample record says nobody has it, but Inv-3 still has it
+CONFLICT: DNA Sample held by Inv-12 and Inv-4 at the same time
+Inv-7 returned Fingerprint Card
+CONFLICT: DNA Sample held by Inv-6 and Inv-4 at the same time
+Inv-5 returned Weapon
+CONFLICT: DNA Sample record says nobody has it, but Inv-9 still has it
+Inv-3 returned DNA Sample
+Inv-12 returned DNA Sample
+Inv-6 returned DNA Sample
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-1 still has it
+CONFLICT: Weapon record says nobody has it, but Inv-2 still has it
+Inv-9 returned DNA Sample
+Inv-1 returned Fingerprint Card
+Inv-2 returned Weapon
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-10 still has it
+Inv-10 returned Fingerprint Card
+CONFLICT: Weapon record says nobody has it, but Inv-8 still has it
+CONFLICT: Weapon record says nobody has it, but Inv-11 still has it
+Inv-8 returned Weapon
+Inv-11 returned Weapon
+Inv-4 checked out Fingerprint Card (round 4)
+Inv-9 checked out Fingerprint Card (round 5)
+Inv-2 checked out DNA Sample (round 5)
+Inv-12 checked out Fingerprint Card (round 5)
+Inv-6 checked out Fingerprint Card (round 5)
+Inv-7 checked out Weapon (round 5)
+Inv-5 checked out DNA Sample (round 5)
+Inv-3 checked out Fingerprint Card (round 5)
+Inv-1 checked out Weapon (round 5)
+Inv-10 checked out Weapon (round 5)
+Inv-8 checked out DNA Sample (round 5)
+Inv-11 checked out DNA Sample (round 5)
+CONFLICT: Fingerprint Card held by Inv-4 and Inv-6 at the same time
+Inv-4 returned Fingerprint Card
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-9 still has it
+Inv-9 returned Fingerprint Card
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-12 still has it
+CONFLICT: DNA Sample held by Inv-2 and Inv-11 at the same time
+Inv-4 refused: Weapon is checked out, will try again
+Inv-12 returned Fingerprint Card
+Inv-2 returned DNA Sample
+CONFLICT: Weapon held by Inv-7 and Inv-10 at the same time
+Inv-7 returned Weapon
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-6 still has it
+CONFLICT: DNA Sample record says nobody has it, but Inv-11 still has it
+CONFLICT: DNA Sample record says nobody has it, but Inv-8 still has it
+Inv-6 returned Fingerprint Card
+Inv-11 returned DNA Sample
+Inv-8 returned DNA Sample
+CONFLICT: DNA Sample record says nobody has it, but Inv-5 still has it
+CONFLICT: Fingerprint Card record says nobody has it, but Inv-3 still has it
+CONFLICT: Weapon record says nobody has it, but Inv-10 still has it
+Inv-5 returned DNA Sample
+CONFLICT: Weapon record says nobody has it, but Inv-1 still has it
+Inv-1 returned Weapon
+Inv-3 returned Fingerprint Card
+Inv-10 returned Weapon
+Inv-4 checked out Weapon (round 5)
+Inv-4 returned Weapon
+
+===== SUMMARY: EvidenceLockerV1 (no synchronization) =====
+Settings: investigators=12, rounds=5, window sleep=2 ms
+Checkouts: 60 successful (expected 60), 6 refused attempts (item was taken, retried)
+Conflicts (same item held by 2 investigators): 53
+Weapon: expected 40 custody entries, found 38, lost 2
+   first log entries: OUT Inv-8 | OUT Inv-2 | OUT Inv-5 | IN  Inv-5 | IN  Inv-2 | IN  Inv-8 | 
+DNA Sample: expected 40 custody entries, found 40, lost 0
+   first log entries: OUT Inv-12 | OUT Inv-3 | OUT Inv-6 | OUT Inv-9 | IN  Inv-6 | IN  Inv-12 | 
+Fingerprint Card: expected 40 custody entries, found 40, lost 0
+   first log entries: OUT Inv-10 | OUT Inv-1 | OUT Inv-7 | OUT Inv-4 | IN  Inv-7 | IN  Inv-1 | 
+Lost custody entries: 2
+RESULT: PROBLEMS FOUND - 53 conflicts, 2 lost entries
+### exit code: 0 (added by tests/run_all_tests.sh)

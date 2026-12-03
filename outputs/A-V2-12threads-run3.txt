@@ -1,0 +1,523 @@
+=== EvidenceLockerV2 (Semaphore per item) ===
+Settings: investigators=12, rounds=5, window sleep=2 ms
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-7 refused: Fingerprint Card is checked out, will try again
+Inv-10 refused: Fingerprint Card is checked out, will try again
+Inv-8 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-2 checked out Weapon (round 1)
+Inv-1 checked out Fingerprint Card (round 1)
+Inv-3 checked out DNA Sample (round 1)
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-7 refused: Fingerprint Card is checked out, will try again
+Inv-10 refused: Fingerprint Card is checked out, will try again
+Inv-8 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-7 refused: Fingerprint Card is checked out, will try again
+Inv-10 refused: Fingerprint Card is checked out, will try again
+Inv-8 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-7 refused: Fingerprint Card is checked out, will try again
+Inv-2 returned Weapon
+Inv-1 returned Fingerprint Card
+Inv-3 returned DNA Sample
+Inv-10 checked out Fingerprint Card (round 1)
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-2 checked out DNA Sample (round 2)
+Inv-3 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-8 checked out Weapon (round 1)
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-1 refused: Weapon is checked out, will try again
+Inv-7 refused: Fingerprint Card is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-3 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-1 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-7 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 returned Fingerprint Card
+Inv-1 refused: Weapon is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-2 returned DNA Sample
+Inv-10 refused: Weapon is checked out, will try again
+Inv-8 returned Weapon
+Inv-7 checked out Fingerprint Card (round 1)
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-3 refused: Fingerprint Card is checked out, will try again
+Inv-2 refused: Fingerprint Card is checked out, will try again
+Inv-6 checked out DNA Sample (round 1)
+Inv-8 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-5 checked out Weapon (round 1)
+Inv-1 refused: Weapon is checked out, will try again
+Inv-3 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-8 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-1 refused: Weapon is checked out, will try again
+Inv-2 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-8 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-7 returned Fingerprint Card
+Inv-7 refused: Weapon is checked out, will try again
+Inv-6 returned DNA Sample
+Inv-1 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-3 checked out Fingerprint Card (round 2)
+Inv-2 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-5 returned Weapon
+Inv-9 checked out DNA Sample (round 1)
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-8 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-8 refused: DNA Sample is checked out, will try again
+Inv-1 checked out Weapon (round 2)
+Inv-2 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-3 returned Fingerprint Card
+Inv-3 refused: Weapon is checked out, will try again
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-9 returned DNA Sample
+Inv-10 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-3 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-8 checked out DNA Sample (round 2)
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-1 returned Weapon
+Inv-2 checked out Fingerprint Card (round 3)
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-10 checked out Weapon (round 2)
+Inv-11 refused: Weapon is checked out, will try again
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-3 refused: Weapon is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-8 returned DNA Sample
+Inv-3 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-2 returned Fingerprint Card
+Inv-2 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-10 returned Weapon
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-8 checked out Fingerprint Card (round 3)
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 checked out DNA Sample (round 2)
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-3 checked out Weapon (round 3)
+Inv-7 refused: Weapon is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-8 returned Fingerprint Card
+Inv-8 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-5 returned DNA Sample
+Inv-3 returned Weapon
+Inv-4 checked out Fingerprint Card (round 1)
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-8 checked out Weapon (round 4)
+Inv-7 refused: Weapon is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-3 checked out DNA Sample (round 4)
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-4 returned Fingerprint Card
+Inv-4 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-3 returned DNA Sample
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-8 returned Weapon
+Inv-3 checked out Fingerprint Card (round 5)
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-8 checked out DNA Sample (round 5)
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-4 checked out Weapon (round 2)
+Inv-2 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-10 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-2 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-3 returned Fingerprint Card
+Inv-8 returned DNA Sample
+Inv-2 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-4 returned Weapon
+Inv-6 checked out Fingerprint Card (round 2)
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-10 checked out DNA Sample (round 3)
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-2 checked out Weapon (round 4)
+Inv-7 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-6 returned Fingerprint Card
+Inv-6 refused: Weapon is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-7 refused: Weapon is checked out, will try again
+Inv-10 returned DNA Sample
+Inv-11 refused: Weapon is checked out, will try again
+Inv-6 refused: Weapon is checked out, will try again
+Inv-10 checked out Fingerprint Card (round 4)
+Inv-2 returned Weapon
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-12 checked out DNA Sample (round 1)
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-2 refused: DNA Sample is checked out, will try again
+Inv-7 checked out Weapon (round 2)
+Inv-6 refused: Weapon is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-1 refused: DNA Sample is checked out, will try again
+Inv-2 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-10 returned Fingerprint Card
+Inv-10 refused: Weapon is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-12 returned DNA Sample
+Inv-9 checked out Fingerprint Card (round 2)
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-7 returned Weapon
+Inv-1 checked out DNA Sample (round 3)
+Inv-2 refused: DNA Sample is checked out, will try again
+Inv-7 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-2 refused: DNA Sample is checked out, will try again
+Inv-7 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-6 checked out Weapon (round 3)
+Inv-10 refused: Weapon is checked out, will try again
+Inv-5 refused: Fingerprint Card is checked out, will try again
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-9 returned Fingerprint Card
+Inv-9 refused: Weapon is checked out, will try again
+Inv-2 refused: DNA Sample is checked out, will try again
+Inv-7 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-1 returned DNA Sample
+Inv-10 refused: Weapon is checked out, will try again
+Inv-9 refused: Weapon is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-5 checked out Fingerprint Card (round 3)
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-6 returned Weapon
+Inv-1 refused: Fingerprint Card is checked out, will try again
+Inv-2 checked out DNA Sample (round 5)
+Inv-7 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-1 refused: Fingerprint Card is checked out, will try again
+Inv-9 checked out Weapon (round 3)
+Inv-7 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-1 refused: Fingerprint Card is checked out, will try again
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-7 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Weapon is checked out, will try again
+Inv-5 returned Fingerprint Card
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-2 returned DNA Sample
+Inv-11 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-1 checked out Fingerprint Card (round 4)
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-9 returned Weapon
+Inv-7 checked out DNA Sample (round 3)
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-11 checked out Weapon (round 1)
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-1 returned Fingerprint Card
+Inv-1 refused: Weapon is checked out, will try again
+Inv-4 refused: DNA Sample is checked out, will try again
+Inv-7 returned DNA Sample
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-1 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-11 returned Weapon
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-7 checked out Fingerprint Card (round 4)
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-4 checked out DNA Sample (round 3)
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-11 refused: DNA Sample is checked out, will try again
+Inv-1 checked out Weapon (round 5)
+Inv-10 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-12 refused: Fingerprint Card is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-11 refused: DNA Sample is checked out, will try again
+Inv-7 returned Fingerprint Card
+Inv-7 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-6 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-11 refused: DNA Sample is checked out, will try again
+Inv-4 returned DNA Sample
+Inv-7 refused: Weapon is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-1 returned Weapon
+Inv-12 checked out Fingerprint Card (round 2)
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: DNA Sample is checked out, will try again
+Inv-6 checked out DNA Sample (round 4)
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-7 checked out Weapon (round 5)
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-4 refused: Fingerprint Card is checked out, will try again
+Inv-11 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-12 returned Fingerprint Card
+Inv-12 refused: Weapon is checked out, will try again
+Inv-11 refused: DNA Sample is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-7 returned Weapon
+Inv-6 returned DNA Sample
+Inv-4 checked out Fingerprint Card (round 4)
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-12 checked out Weapon (round 3)
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-11 checked out DNA Sample (round 2)
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-6 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-12 returned Weapon
+Inv-12 refused: DNA Sample is checked out, will try again
+Inv-4 returned Fingerprint Card
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-11 returned DNA Sample
+Inv-4 checked out Weapon (round 5)
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-6 checked out Fingerprint Card (round 5)
+Inv-11 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-12 checked out DNA Sample (round 4)
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-10 refused: Weapon is checked out, will try again
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-11 refused: Fingerprint Card is checked out, will try again
+Inv-4 returned Weapon
+Inv-9 refused: DNA Sample is checked out, will try again
+Inv-12 returned DNA Sample
+Inv-6 returned Fingerprint Card
+Inv-10 checked out Weapon (round 5)
+Inv-12 checked out Fingerprint Card (round 5)
+Inv-5 refused: Weapon is checked out, will try again
+Inv-11 refused: Fingerprint Card is checked out, will try again
+Inv-9 checked out DNA Sample (round 4)
+Inv-5 refused: Weapon is checked out, will try again
+Inv-11 refused: Fingerprint Card is checked out, will try again
+Inv-5 refused: Weapon is checked out, will try again
+Inv-11 refused: Fingerprint Card is checked out, will try again
+Inv-12 returned Fingerprint Card
+Inv-10 returned Weapon
+Inv-9 returned DNA Sample
+Inv-5 checked out Weapon (round 4)
+Inv-11 checked out Fingerprint Card (round 3)
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-9 refused: Fingerprint Card is checked out, will try again
+Inv-11 returned Fingerprint Card
+Inv-11 refused: Weapon is checked out, will try again
+Inv-5 returned Weapon
+Inv-5 checked out DNA Sample (round 5)
+Inv-9 checked out Fingerprint Card (round 5)
+Inv-11 checked out Weapon (round 4)
+Inv-5 returned DNA Sample
+Inv-9 returned Fingerprint Card
+Inv-11 returned Weapon
+Inv-11 checked out DNA Sample (round 5)
+Inv-11 returned DNA Sample
+
+===== SUMMARY: EvidenceLockerV2 (Semaphore per item) =====
+Settings: investigators=12, rounds=5, window sleep=2 ms
+Checkouts: 60 successful (expected 60), 387 refused attempts (item was taken, retried)
+Conflicts (same item held by 2 investigators): 0
+Weapon: expected 40 custody entries, found 40, lost 0
+   first log entries: OUT Inv-2 | IN  Inv-2 | OUT Inv-8 | IN  Inv-8 | OUT Inv-5 | IN  Inv-5 | 
+DNA Sample: expected 40 custody entries, found 40, lost 0
+   first log entries: OUT Inv-3 | IN  Inv-3 | OUT Inv-2 | IN  Inv-2 | OUT Inv-6 | IN  Inv-6 | 
+Fingerprint Card: expected 40 custody entries, found 40, lost 0
+   first log entries: OUT Inv-1 | IN  Inv-1 | OUT Inv-10 | IN  Inv-10 | OUT Inv-7 | IN  Inv-7 | 
+Lost custody entries: 0
+RESULT: no problem appeared in this run
+### exit code: 0 (added by tests/run_all_tests.sh)

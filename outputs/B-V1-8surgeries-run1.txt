@@ -1,0 +1,166 @@
+=== OperatingRoomsV1 (no synchronization) ===
+Settings: surgeries=8, rounds=5, window sleep=2 ms
+S4 booked OR-2 + Dr. Sara (round 1)
+S6 booked OR-1 + Dr. Ali (round 1)
+S7 booked OR-2 + Dr. Sara (round 1)
+S1 booked OR-1 + Dr. Ali (round 1)
+S2 booked OR-1 + Dr. Ali (round 1)
+S5 booked OR-1 + Dr. Ali (round 1)
+S3 booked OR-2 + Dr. Sara (round 1)
+S8 booked OR-2 + Dr. Sara (round 1)
+S1 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-1 used by S6 and S1
+DOUBLE BOOKING: OR-1 used by S5 and S1
+DOUBLE BOOKING: OR-2 used by S4 and S8
+DOUBLE BOOKING: OR-2 used by S7 and S8
+S8 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 used by S2 and S1
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S2 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S5 was still using it
+S5 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S7 was still using it
+S7 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S4 was still using it
+S4 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-2 was freed by another surgery while S3 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S3 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S6 was still using it
+S2 finished, freed OR-1 + Dr. Ali
+S6 finished, freed OR-1 + Dr. Ali
+S1 booked OR-1 + Dr. Ali (round 2)
+S8 booked OR-2 + Dr. Sara (round 2)
+S5 booked OR-1 + Dr. Ali (round 2)
+S7 booked OR-2 + Dr. Sara (round 2)
+S4 booked OR-2 + Dr. Sara (round 2)
+S3 booked OR-2 + Dr. Sara (round 2)
+S2 booked OR-1 + Dr. Ali (round 2)
+S6 booked OR-1 + Dr. Ali (round 2)
+DOUBLE BOOKING: OR-2 used by S8 and S3
+DOUBLE BOOKING: Dr. Sara used by S8 and S3
+S8 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 used by S1 and S6
+DOUBLE BOOKING: Dr. Ali used by S1 and S6
+S1 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-1 was freed by another surgery while S5 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S5 was still using it
+DOUBLE BOOKING: OR-2 was freed by another surgery while S4 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S4 was still using it
+S4 finished, freed OR-2 + Dr. Sara
+S5 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S7 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S7 was still using it
+S7 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 was freed by another surgery while S6 was still using it
+DOUBLE BOOKING: OR-1 was freed by another surgery while S2 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S6 was still using it
+S6 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S3 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S3 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S2 was still using it
+S2 finished, freed OR-1 + Dr. Ali
+S8 booked OR-2 + Dr. Sara (round 3)
+S1 booked OR-1 + Dr. Ali (round 3)
+S4 booked OR-2 + Dr. Sara (round 3)
+S5 booked OR-1 + Dr. Ali (round 3)
+S7 booked OR-2 + Dr. Sara (round 3)
+S6 booked OR-1 + Dr. Ali (round 3)
+S3 booked OR-2 + Dr. Sara (round 3)
+S2 booked OR-1 + Dr. Ali (round 3)
+DOUBLE BOOKING: OR-2 used by S8 and S3
+DOUBLE BOOKING: Dr. Sara used by S8 and S3
+S8 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 used by S1 and S2
+DOUBLE BOOKING: Dr. Ali used by S1 and S2
+S1 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-1 was freed by another surgery while S5 was still using it
+DOUBLE BOOKING: OR-2 was freed by another surgery while S7 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S7 was still using it
+S7 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-2 was freed by another surgery while S4 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S4 was still using it
+S4 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 was freed by another surgery while S6 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S6 was still using it
+DOUBLE BOOKING: OR-1 was freed by another surgery while S2 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S2 was still using it
+S2 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S5 was still using it
+S5 finished, freed OR-1 + Dr. Ali
+S6 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S3 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S3 finished, freed OR-2 + Dr. Sara
+S8 booked OR-2 + Dr. Sara (round 4)
+S1 booked OR-1 + Dr. Ali (round 4)
+S4 booked OR-2 + Dr. Sara (round 4)
+S7 booked OR-2 + Dr. Sara (round 4)
+S2 booked OR-1 + Dr. Ali (round 4)
+S5 booked OR-1 + Dr. Ali (round 4)
+S6 booked OR-1 + Dr. Ali (round 4)
+S3 booked OR-2 + Dr. Sara (round 4)
+DOUBLE BOOKING: OR-1 used by S1 and S6
+DOUBLE BOOKING: Dr. Ali used by S1 and S6
+S1 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 used by S8 and S3
+DOUBLE BOOKING: Dr. Sara used by S8 and S3
+S8 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-2 was freed by another surgery while S4 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S4 was still using it
+DOUBLE BOOKING: OR-1 was freed by another surgery while S6 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S6 was still using it
+S6 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S7 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S7 was still using it
+S7 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 was freed by another surgery while S2 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S2 was still using it
+S2 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-1 was freed by another surgery while S5 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S5 was still using it
+S5 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S3 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S3 finished, freed OR-2 + Dr. Sara
+S4 finished, freed OR-2 + Dr. Sara
+S1 booked OR-1 + Dr. Ali (round 5)
+S8 booked OR-2 + Dr. Sara (round 5)
+S7 booked OR-2 + Dr. Sara (round 5)
+S6 booked OR-1 + Dr. Ali (round 5)
+S2 booked OR-1 + Dr. Ali (round 5)
+S5 booked OR-1 + Dr. Ali (round 5)
+S3 booked OR-2 + Dr. Sara (round 5)
+S4 booked OR-2 + Dr. Sara (round 5)
+DOUBLE BOOKING: OR-1 used by S1 and S5
+DOUBLE BOOKING: Dr. Ali used by S1 and S5
+DOUBLE BOOKING: OR-2 used by S8 and S4
+DOUBLE BOOKING: Dr. Sara used by S8 and S4
+S8 finished, freed OR-2 + Dr. Sara
+S1 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S7 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S7 was still using it
+S7 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: OR-1 was freed by another surgery while S6 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S6 was still using it
+S6 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-1 was freed by another surgery while S2 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S2 was still using it
+S2 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-1 was freed by another surgery while S5 was still using it
+DOUBLE BOOKING: Dr. Ali was freed by another surgery while S5 was still using it
+S5 finished, freed OR-1 + Dr. Ali
+DOUBLE BOOKING: OR-2 was freed by another surgery while S4 was still using it
+DOUBLE BOOKING: OR-2 was freed by another surgery while S3 was still using it
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S3 was still using it
+S3 finished, freed OR-2 + Dr. Sara
+DOUBLE BOOKING: Dr. Sara was freed by another surgery while S4 was still using it
+S4 finished, freed OR-2 + Dr. Sara
+
+===== SUMMARY: OperatingRoomsV1 (no synchronization) =====
+Settings: surgeries=8, rounds=5, window sleep=2 ms
+Bookings: 40 successful (expected 40), 0 waits (room or surgeon busy)
+Double bookings: rooms=38, surgeons=38, total=76
+RESULT: PROBLEMS FOUND - 76 double bookings
+Program finished normally.
+### exit code: 0 (added by tests/run_all_tests.sh)

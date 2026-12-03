@@ -1,0 +1,65 @@
+Summary of every saved run (generated from outputs/*.txt by tests/run_all_tests.sh)
+A-V1-12threads-run1 | exit=0 | Checkouts: 60 successful (expected 60), 11 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 55 Lost custody entries: 1 | RESULT: PROBLEMS FOUND - 55 conflicts, 1 lost entries
+A-V1-12threads-run2 | exit=0 | Checkouts: 60 successful (expected 60), 6 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 53 Lost custody entries: 2 | RESULT: PROBLEMS FOUND - 53 conflicts, 2 lost entries
+A-V1-12threads-run3 | exit=0 | Checkouts: 60 successful (expected 60), 0 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 46 Lost custody entries: 1 | RESULT: PROBLEMS FOUND - 46 conflicts, 1 lost entries
+A-V1-default-run1 | exit=0 | Checkouts: 30 successful (expected 30), 4 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 23 Lost custody entries: 1 | RESULT: PROBLEMS FOUND - 23 conflicts, 1 lost entries
+A-V1-default-run2 | exit=0 | Checkouts: 30 successful (expected 30), 4 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 17 Lost custody entries: 0 | RESULT: PROBLEMS FOUND - 17 conflicts, 0 lost entries
+A-V1-default-run3 | exit=0 | Checkouts: 30 successful (expected 30), 4 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 24 Lost custody entries: 0 | RESULT: PROBLEMS FOUND - 24 conflicts, 0 lost entries
+A-V1-default-run4 | exit=0 | Checkouts: 30 successful (expected 30), 0 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 17 Lost custody entries: 0 | RESULT: PROBLEMS FOUND - 17 conflicts, 0 lost entries
+A-V1-default-run5 | exit=0 | Checkouts: 30 successful (expected 30), 3 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 24 Lost custody entries: 0 | RESULT: PROBLEMS FOUND - 24 conflicts, 0 lost entries
+A-V1-nosleep-run1 | exit=0 | Checkouts: 30 successful (expected 30), 63 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V1-nosleep-run2 | exit=0 | Checkouts: 30 successful (expected 30), 73 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 1 | RESULT: PROBLEMS FOUND - 0 conflicts, 1 lost entries
+A-V1-nosleep-run3 | exit=0 | Checkouts: 30 successful (expected 30), 67 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V1-sleep20-run1 | exit=0 | Checkouts: 30 successful (expected 30), 5 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 24 Lost custody entries: 0 | RESULT: PROBLEMS FOUND - 24 conflicts, 0 lost entries
+A-V1-sleep20-run2 | exit=0 | Checkouts: 30 successful (expected 30), 10 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 23 Lost custody entries: 1 | RESULT: PROBLEMS FOUND - 23 conflicts, 1 lost entries
+A-V1-sleep20-run3 | exit=0 | Checkouts: 30 successful (expected 30), 2 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 18 Lost custody entries: 1 | RESULT: PROBLEMS FOUND - 18 conflicts, 1 lost entries
+A-V2-12threads-run1 | exit=0 | Checkouts: 60 successful (expected 60), 383 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-12threads-run2 | exit=0 | Checkouts: 60 successful (expected 60), 395 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-12threads-run3 | exit=0 | Checkouts: 60 successful (expected 60), 387 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-default-run1 | exit=0 | Checkouts: 30 successful (expected 30), 73 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-default-run2 | exit=0 | Checkouts: 30 successful (expected 30), 61 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-default-run3 | exit=0 | Checkouts: 30 successful (expected 30), 78 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-default-run4 | exit=0 | Checkouts: 30 successful (expected 30), 65 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-default-run5 | exit=0 | Checkouts: 30 successful (expected 30), 78 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-nosleep-run1 | exit=0 | Checkouts: 30 successful (expected 30), 80 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-nosleep-run2 | exit=0 | Checkouts: 30 successful (expected 30), 49 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-nosleep-run3 | exit=0 | Checkouts: 30 successful (expected 30), 66 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-sleep20-run1 | exit=0 | Checkouts: 30 successful (expected 30), 71 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-sleep20-run2 | exit=0 | Checkouts: 30 successful (expected 30), 73 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+A-V2-sleep20-run3 | exit=0 | Checkouts: 30 successful (expected 30), 54 refused attempts (item was taken, retried) Conflicts (same item held by 2 investigators): 0 Lost custody entries: 0 | RESULT: no problem appeared in this run
+B-V1-8surgeries-run1 | exit=0 | Bookings: 40 successful (expected 40), 0 waits (room or surgeon busy) Double bookings: rooms=38, surgeons=38, total=76 | RESULT: PROBLEMS FOUND - 76 double bookings
+B-V1-8surgeries-run2 | exit=0 | Bookings: 40 successful (expected 40), 0 waits (room or surgeon busy) Double bookings: rooms=36, surgeons=36, total=72 | RESULT: PROBLEMS FOUND - 72 double bookings
+B-V1-8surgeries-run3 | exit=0 | Bookings: 40 successful (expected 40), 0 waits (room or surgeon busy) Double bookings: rooms=31, surgeons=31, total=62 | RESULT: PROBLEMS FOUND - 62 double bookings
+B-V1-default-run1 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=11, surgeons=11, total=22 | RESULT: PROBLEMS FOUND - 22 double bookings
+B-V1-default-run2 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=18, surgeons=18, total=36 | RESULT: PROBLEMS FOUND - 36 double bookings
+B-V1-default-run3 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=12, surgeons=12, total=24 | RESULT: PROBLEMS FOUND - 24 double bookings
+B-V1-default-run4 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=10, surgeons=10, total=20 | RESULT: PROBLEMS FOUND - 20 double bookings
+B-V1-default-run5 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=10, surgeons=10, total=20 | RESULT: PROBLEMS FOUND - 20 double bookings
+B-V1-nosleep-run1 | exit=0 | Bookings: 20 successful (expected 20), 31 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V1-nosleep-run2 | exit=0 | Bookings: 20 successful (expected 20), 25 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V1-nosleep-run3 | exit=0 | Bookings: 20 successful (expected 20), 26 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V1-sleep20-run1 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=12, surgeons=12, total=24 | RESULT: PROBLEMS FOUND - 24 double bookings
+B-V1-sleep20-run2 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=11, surgeons=11, total=22 | RESULT: PROBLEMS FOUND - 22 double bookings
+B-V1-sleep20-run3 | exit=0 | Bookings: 20 successful (expected 20), 0 waits (room or surgeon busy) Double bookings: rooms=15, surgeons=15, total=30 | RESULT: PROBLEMS FOUND - 30 double bookings
+B-V2-8surgeries-run1 | exit=0 | Bookings: 40 successful (expected 40), 141 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-8surgeries-run2 | exit=0 | Bookings: 40 successful (expected 40), 162 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-8surgeries-run3 | exit=0 | Bookings: 40 successful (expected 40), 136 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-deadlock-8surgeries-run1 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-deadlock-8surgeries-run2 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-deadlock-8surgeries-run3 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-deadlock-run1 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-deadlock-run2 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-deadlock-run3 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-deadlock-run4 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-deadlock-run5 | exit=1 | | RESULT: DEADLOCK - stopping with System.exit(1) so the program does not hang
+B-V2-default-run1 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-default-run2 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-default-run3 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-default-run4 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-default-run5 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-nosleep-run1 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-nosleep-run2 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-nosleep-run3 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-sleep20-run1 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-sleep20-run2 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run
+B-V2-sleep20-run3 | exit=0 | Bookings: 20 successful (expected 20), 12 waits (room or surgeon busy) Double bookings: rooms=0, surgeons=0, total=0 | RESULT: no problem appeared in this run

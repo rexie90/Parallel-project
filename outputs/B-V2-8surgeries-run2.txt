@@ -1,0 +1,252 @@
+=== OperatingRoomsV2 (synchronized, FIXED lock order) ===
+Settings: surgeries=8, rounds=5, window sleep=2 ms
+S4 booked OR-2 + Dr. Sara (round 1)
+S1 booked OR-1 + Dr. Ali (round 1)
+S6 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S1 finished, freed OR-1 + Dr. Ali
+S8 waits: OR-2 or Dr. Sara is busy
+S6 booked OR-1 + Dr. Ali (round 1)
+S7 waits: OR-2 or Dr. Sara is busy
+S4 finished, freed OR-2 + Dr. Sara
+S5 waits: OR-1 or Dr. Ali is busy
+S8 booked OR-2 + Dr. Sara (round 1)
+S1 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S6 finished, freed OR-1 + Dr. Ali
+S5 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S1 booked OR-1 + Dr. Ali (round 2)
+S3 waits: OR-2 or Dr. Sara is busy
+S8 finished, freed OR-2 + Dr. Sara
+S2 waits: OR-1 or Dr. Ali is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S7 booked OR-2 + Dr. Sara (round 1)
+S6 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S1 finished, freed OR-1 + Dr. Ali
+S8 waits: OR-2 or Dr. Sara is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S5 booked OR-1 + Dr. Ali (round 1)
+S4 waits: OR-2 or Dr. Sara is busy
+S7 finished, freed OR-2 + Dr. Sara
+S6 waits: OR-1 or Dr. Ali is busy
+S5 finished, freed OR-1 + Dr. Ali
+S3 booked OR-2 + Dr. Sara (round 1)
+S2 booked OR-1 + Dr. Ali (round 1)
+S8 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S3 finished, freed OR-2 + Dr. Sara
+S1 waits: OR-1 or Dr. Ali is busy
+S2 finished, freed OR-1 + Dr. Ali
+S4 booked OR-2 + Dr. Sara (round 2)
+S6 booked OR-1 + Dr. Ali (round 2)
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S4 finished, freed OR-2 + Dr. Sara
+S5 waits: OR-1 or Dr. Ali is busy
+S6 finished, freed OR-1 + Dr. Ali
+S8 booked OR-2 + Dr. Sara (round 2)
+S1 booked OR-1 + Dr. Ali (round 3)
+S3 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S8 finished, freed OR-2 + Dr. Sara
+S3 waits: OR-2 or Dr. Sara is busy
+S1 finished, freed OR-1 + Dr. Ali
+S2 waits: OR-1 or Dr. Ali is busy
+S7 booked OR-2 + Dr. Sara (round 2)
+S5 booked OR-1 + Dr. Ali (round 2)
+S4 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S5 finished, freed OR-1 + Dr. Ali
+S3 waits: OR-2 or Dr. Sara is busy
+S2 booked OR-1 + Dr. Ali (round 2)
+S8 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S7 finished, freed OR-2 + Dr. Sara
+S5 waits: OR-1 or Dr. Ali is busy
+S3 booked OR-2 + Dr. Sara (round 2)
+S6 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S2 finished, freed OR-1 + Dr. Ali
+S4 waits: OR-2 or Dr. Sara is busy
+S6 booked OR-1 + Dr. Ali (round 3)
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S3 finished, freed OR-2 + Dr. Sara
+S2 waits: OR-1 or Dr. Ali is busy
+S4 booked OR-2 + Dr. Sara (round 3)
+S1 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S6 finished, freed OR-1 + Dr. Ali
+S8 waits: OR-2 or Dr. Sara is busy
+S1 booked OR-1 + Dr. Ali (round 4)
+S3 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S4 finished, freed OR-2 + Dr. Sara
+S6 waits: OR-1 or Dr. Ali is busy
+S8 booked OR-2 + Dr. Sara (round 3)
+S5 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S1 finished, freed OR-1 + Dr. Ali
+S2 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 booked OR-1 + Dr. Ali (round 3)
+S4 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S8 finished, freed OR-2 + Dr. Sara
+S1 waits: OR-1 or Dr. Ali is busy
+S7 booked OR-2 + Dr. Sara (round 3)
+S2 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S5 finished, freed OR-1 + Dr. Ali
+S6 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S2 booked OR-1 + Dr. Ali (round 3)
+S1 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S7 finished, freed OR-2 + Dr. Sara
+S5 waits: OR-1 or Dr. Ali is busy
+S3 booked OR-2 + Dr. Sara (round 3)
+S6 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S2 finished, freed OR-1 + Dr. Ali
+S4 waits: OR-2 or Dr. Sara is busy
+S6 booked OR-1 + Dr. Ali (round 4)
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S1 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S3 finished, freed OR-2 + Dr. Sara
+S2 waits: OR-1 or Dr. Ali is busy
+S4 booked OR-2 + Dr. Sara (round 4)
+S1 waits: OR-1 or Dr. Ali is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 waits: OR-1 or Dr. Ali is busy
+S6 finished, freed OR-1 + Dr. Ali
+S8 waits: OR-2 or Dr. Sara is busy
+S1 booked OR-1 + Dr. Ali (round 5)
+S3 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S1 finished, freed OR-1 + Dr. Ali
+S8 waits: OR-2 or Dr. Sara is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S5 booked OR-1 + Dr. Ali (round 4)
+S4 finished, freed OR-2 + Dr. Sara
+S6 waits: OR-1 or Dr. Ali is busy
+S8 booked OR-2 + Dr. Sara (round 4)
+S2 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S5 finished, freed OR-1 + Dr. Ali
+S7 waits: OR-2 or Dr. Sara is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S2 booked OR-1 + Dr. Ali (round 4)
+S7 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S8 finished, freed OR-2 + Dr. Sara
+S5 waits: OR-1 or Dr. Ali is busy
+S2 finished, freed OR-1 + Dr. Ali
+S6 waits: OR-1 or Dr. Ali is busy
+S7 booked OR-2 + Dr. Sara (round 4)
+S4 waits: OR-2 or Dr. Sara is busy
+S5 booked OR-1 + Dr. Ali (round 5)
+S3 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S2 waits: OR-1 or Dr. Ali is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S6 waits: OR-1 or Dr. Ali is busy
+S5 finished, freed OR-1 + Dr. Ali
+S4 waits: OR-2 or Dr. Sara is busy
+S7 finished, freed OR-2 + Dr. Sara
+S2 booked OR-1 + Dr. Ali (round 5)
+S6 waits: OR-1 or Dr. Ali is busy
+S2 finished, freed OR-1 + Dr. Ali
+S3 booked OR-2 + Dr. Sara (round 4)
+S8 waits: OR-2 or Dr. Sara is busy
+S6 booked OR-1 + Dr. Ali (round 5)
+S4 waits: OR-2 or Dr. Sara is busy
+S6 finished, freed OR-1 + Dr. Ali
+S7 waits: OR-2 or Dr. Sara is busy
+S4 waits: OR-2 or Dr. Sara is busy
+S3 finished, freed OR-2 + Dr. Sara
+S8 waits: OR-2 or Dr. Sara is busy
+S4 booked OR-2 + Dr. Sara (round 5)
+S7 waits: OR-2 or Dr. Sara is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S8 waits: OR-2 or Dr. Sara is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S4 finished, freed OR-2 + Dr. Sara
+S8 booked OR-2 + Dr. Sara (round 5)
+S3 waits: OR-2 or Dr. Sara is busy
+S7 waits: OR-2 or Dr. Sara is busy
+S3 waits: OR-2 or Dr. Sara is busy
+S8 finished, freed OR-2 + Dr. Sara
+S7 booked OR-2 + Dr. Sara (round 5)
+S3 waits: OR-2 or Dr. Sara is busy
+S7 finished, freed OR-2 + Dr. Sara
+S3 booked OR-2 + Dr. Sara (round 5)
+S3 finished, freed OR-2 + Dr. Sara
+
+===== SUMMARY: OperatingRoomsV2 (synchronized, FIXED lock order) =====
+Settings: surgeries=8, rounds=5, window sleep=2 ms
+Bookings: 40 successful (expected 40), 162 waits (room or surgeon busy)
+Double bookings: rooms=0, surgeons=0, total=0
+RESULT: no problem appeared in this run
+Program finished normally.
+### exit code: 0 (added by tests/run_all_tests.sh)
