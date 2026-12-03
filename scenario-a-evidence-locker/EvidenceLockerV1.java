@@ -1,233 +1,222 @@
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Set;
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.atomic.AtomicInteger;
-
-/**
- * Scenario A - Evidence Locker, Version 1: WITHOUT synchronization.
+/*
+ * Scenario A: Evidence Locker
+ * Version 1: WITHOUT synchronization
+ * Author: Retaj Alsakhri (Student 1)
  *
- * Threads: investigators. Each one does several rounds of
- *          check out an evidence item -> use it -> return it.
- * Shared:  each Evidence item (status, current holder) and its own
- *          Chain of Custody log (an ArrayList of OUT/IN entries).
+ * What this program demonstrates:
+ *   Several investigators (threads) check evidence items out of a shared locker,
+ *   use them, and return them. Nothing is synchronized, so two investigators can
+ *   check out the SAME item at the same time, and the item's Chain of Custody log
+ *   can lose entries. The program detects both problems and prints a summary.
  *
- * Problem shown: tryCheckOut() is check-then-act with no lock, so two
- * investigators can both see AVAILABLE and both take the same item.
- * The custody log then has OUT, OUT, IN, IN entries and the recorded
- * holder is overwritten, so the chain of custody is broken.
+ * Threads are created the way we learned in LAB8 / LAB15: a class that
+ * extends Thread, given a name, started with start(), and read with getName().
  *
- * Everything marked "instrumentation" only DETECTS and COUNTS problems.
- * It uses thread-safe counters so the counts are reliable; it is not
- * the fix and it does not protect the evidence state.
+ * How to run:
+ *   javac EvidenceLockerV1.java
+ *   java EvidenceLockerV1              defaults: 6 investigators, 2 ms window, 5 rounds
+ *   java EvidenceLockerV1 8 20         8 investigators, 20 ms window
+ *   java EvidenceLockerV1 8 20 10      8 investigators, 20 ms window, 10 rounds
  */
 public class EvidenceLockerV1 {
 
-    static final String VERSION = "EvidenceLockerV1 (NO synchronization)";
+    // ---------------- Settings (can be changed from the command line) ----------------
+    static int investigatorCount = 6; // number of investigator threads          (argument 1)
+    static int windowMs = 2;          // sleep between "is it free?" and "take it" (argument 2)
+    static int rounds = 5;            // how many times each investigator works   (argument 3)
+    static final int USE_MS = 5;      // how long an investigator keeps an item
+    static final int RETRY_MS = 2;    // pause before trying again when the item is taken
 
-    // ---- Parameters (V2 uses exactly the same values for a fair comparison) ----
-    static final int INVESTIGATORS = 6;
-    static final int ROUNDS = 5;
-    static final int CHECK_ACT_WINDOW_MS = 2; // widens the EXISTING gap between check and act; it does not create the bug
-    static final int USE_MS = 3;              // how long an investigator keeps the item (lab analysis)
-    static final int RETRY_PAUSE_MS = 2;      // pause before retrying when the item is taken
+    // The shared locker: every investigator thread uses these same objects.
+    static Evidence[] items;
 
-    enum Status { AVAILABLE, CHECKED_OUT }
-
-    /** One line of an item's Chain of Custody. Immutable. */
-    static final class CustodyEntry {
-        final String action;       // "OUT" or "IN"
-        final String investigator;
-        CustodyEntry(String action, String investigator) {
-            this.action = action;
-            this.investigator = investigator;
+    // Sleeps for ms milliseconds (0 = no sleep at all). Same try/catch style as the labs.
+    static void pause(int ms) {
+        if (ms <= 0) return;
+        try {
+            Thread.sleep(ms);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
         }
-        @Override public String toString() { return action + " by " + investigator; }
     }
 
-    // ---- Instrumentation counters (detection only, NOT the fix) ----
-    static final AtomicInteger successfulCheckouts = new AtomicInteger();
-    static final AtomicInteger refusals = new AtomicInteger();
-    static final AtomicInteger doubleCheckouts = new AtomicInteger();      // anomaly A1
-    static final AtomicInteger wrongHolderOnReturn = new AtomicInteger();  // anomaly A2
-    static final AtomicInteger logWriteFailures = new AtomicInteger();     // ArrayList.add threw under the race
-
-    /** A shared evidence item. Every investigator thread reads and writes these fields. */
+    /*
+     * One piece of evidence in the locker (Weapon, DNA Sample, Fingerprint Card).
+     * ONE object per item, SHARED by all investigator threads.
+     * Its fields are read and written by many threads with no protection in V1.
+     */
     static class Evidence {
-        final String id;
-        final String name;
+        final String name;            // item name; never changes, so it is safe to read
+        boolean checkedOut = false;   // SHARED: true while an investigator has the item
+        String currentHolder = null;  // SHARED: who the locker record says has the item
+        final String[] custodyLog;    // SHARED: this item's own Chain of Custody ("OUT Inv-2", "IN  Inv-2", ...)
+        int logCount = 0;             // SHARED: number of entries written into custodyLog
 
-        // Shared mutable state: NOT protected in V1.
-        Status status = Status.AVAILABLE;
-        String holder = null;                                    // who the record says has the item
-        final List<CustodyEntry> custodyLog = new ArrayList<>(); // this item's own Chain of Custody (not thread-safe)
-
-        // Instrumentation: who REALLY has the item right now, and how many log writes were attempted.
-        final AtomicInteger realHolderCount = new AtomicInteger();
-        final Set<String> realHolderNames = ConcurrentHashMap.newKeySet();
-        final AtomicInteger attemptedLogWrites = new AtomicInteger();
-
-        Evidence(String id, String name) {
-            this.id = id;
+        Evidence(String name, int maxEntries) {
             this.name = name;
+            this.custodyLog = new String[maxEntries];
         }
 
-        /** Returns true if this investigator got the item, false if it was taken. */
-        boolean tryCheckOut(String investigator) throws InterruptedException {
-            if (status == Status.AVAILABLE) {        // CHECK
-                Thread.sleep(CHECK_ACT_WINDOW_MS);   // check->act window: another thread can pass the same check here
-                status = Status.CHECKED_OUT;         // ACT (based on a check that may already be stale)
-                holder = investigator;               // last writer wins: an earlier holder is overwritten
-                appendCustody(new CustodyEntry("OUT", investigator));
-                recordRealCheckout(investigator);    // instrumentation
+        // Tries to check the item out for one investigator.
+        // Returns true if she got it, false if it was already checked out.
+        boolean tryCheckOut(String investigator) {
+            // RACE: the CHECK (is it free?) and the ACT (take it) below are separate steps.
+            // Two investigators can both read checkedOut == false before either one sets it to true.
+            if (!checkedOut) {
+                pause(windowMs);              // widens the gap between check and act. The gap exists
+                                              // without this sleep; it is just too short to see often.
+                currentHolder = investigator; // RACE: a second investigator overwrites the first one's name
+                checkedOut = true;
+                addLog("OUT " + investigator);
                 return true;
             }
             return false;
         }
 
+        // Returns the item to the locker.
         void returnItem(String investigator) {
-            recordRealReturn(investigator);          // instrumentation (reads the record before we change it)
-            status = Status.AVAILABLE;
-            holder = null;
-            appendCustody(new CustodyEntry("IN", investigator));
+            checkedOut = false;           // RACE: if two people had the item, this frees it while the other still has it
+            currentHolder = null;
+            addLog("IN  " + investigator);
         }
 
-        void appendCustody(CustodyEntry entry) {
-            attemptedLogWrites.incrementAndGet();    // instrumentation
-            try {
-                custodyLog.add(entry);               // unsynchronized ArrayList.add: concurrent adds can lose entries
-            } catch (RuntimeException ex) {          // instrumentation: ArrayList can throw when corrupted by a race
-                logWriteFailures.incrementAndGet();
-                System.out.println("!! ANOMALY [log write failed] " + id + " by "
-                        + Thread.currentThread().getName() + ": " + ex);
-            }
+        // Who the record says has the item right now.
+        String getHolder() {
+            return currentHolder;         // RACE: another thread may be changing it at this moment
         }
 
-        // ---- Instrumentation: detects the problem, does not prevent it ----
-        void recordRealCheckout(String investigator) {
-            realHolderNames.add(investigator);
-            int holdersNow = realHolderCount.incrementAndGet();
-            if (holdersNow > 1) {
-                doubleCheckouts.incrementAndGet();
-                System.out.println("!! ANOMALY [double checkout] " + id + " (" + name + ") held by "
-                        + holdersNow + " investigators at once: " + realHolderNames
-                        + "  <- detected by " + investigator);
-            }
-        }
-
-        void recordRealReturn(String investigator) {
-            String recorded = holder;
-            if (!investigator.equals(recorded)) {
-                wrongHolderOnReturn.incrementAndGet();
-                System.out.println("!! ANOMALY [wrong holder] " + id + " record says holder=" + recorded
-                        + " but " + investigator + " is returning it");
-            }
-            realHolderNames.remove(investigator);
-            realHolderCount.decrementAndGet();
+        // Adds one entry to the Chain of Custody.
+        void addLog(String entry) {
+            // RACE: "write slot, then count++" is not one step, and count++ itself is read-add-write.
+            // Two threads can write into the SAME slot (one entry is overwritten and lost).
+            custodyLog[logCount] = entry;
+            logCount++;
         }
     }
 
-    static final Evidence[] items = {
-        new Evidence("E-01", "Weapon"),
-        new Evidence("E-02", "DNA sample"),
-        new Evidence("E-03", "Fingerprint card"),
-    };
+    /*
+     * One investigator = one thread (extends Thread, like LAB8).
+     * Each round: check out an item (retry until she gets it) -> use it -> check that she
+     * still holds it -> return it.
+     */
+    static class Investigator extends Thread {
+        final int number;
 
-    static final CountDownLatch startGate = new CountDownLatch(1);
+        // Results of THIS thread only. Only this thread writes them, and main reads them
+        // after join(). No other thread touches them, so the measurement itself has no race,
+        // and we need no shared counter.
+        int checkouts = 0;   // items she got
+        int refused = 0;     // attempts where her item was already taken (she retried)
+        int conflicts = 0;   // times she found that someone else held "her" item
+        int[] logWrites;     // log entries she wrote per item (OUT + IN): the expected count
 
-    static class Investigator implements Runnable {
-        private final int index;
-        Investigator(int index) { this.index = index; }
+        Investigator(int number) {
+            super("Inv-" + number);        // thread name, read later with getName() (LAB15/LAB16)
+            this.number = number;
+            this.logWrites = new int[items.length];
+        }
 
-        @Override
         public void run() {
-            String me = Thread.currentThread().getName();
-            try {
-                startGate.await();                                     // all investigators start together
-                for (int round = 1; round <= ROUNDS; round++) {
-                    Evidence item = items[(index + round) % items.length]; // fixed plan: 2 investigators per item per round
-                    while (!item.tryCheckOut(me)) {                    // taken: refuse, pause, retry
-                        refusals.incrementAndGet();
-                        Thread.sleep(RETRY_PAUSE_MS);
-                    }
-                    successfulCheckouts.incrementAndGet();
-                    System.out.println("[" + me + "] round " + round + ": checked out " + item.id + " (" + item.name + ")");
-                    Thread.sleep(USE_MS);                              // using the item
-                    item.returnItem(me);
-                    System.out.println("[" + me + "] round " + round + ": returned " + item.id);
+            for (int round = 1; round <= rounds; round++) {
+                // Fixed plan: every round two investigators want the same item, so they compete.
+                int k = (number + round) % items.length;
+                Evidence item = items[k];
+
+                while (!item.tryCheckOut(getName())) {
+                    // Item taken: she is refused, waits a little OUTSIDE tryCheckOut() (holding nothing)
+                    // and tries again. Skipping to the next round instead would let some investigators
+                    // use up all their rounds in a few microseconds and never get any item (starvation).
+                    refused++;
+                    System.out.println(getName() + " refused: " + item.name + " is checked out, will try again");
+                    pause(RETRY_MS);
                 }
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
+                checkouts++;
+                logWrites[k]++;
+                System.out.println(getName() + " checked out " + item.name + " (round " + round + ")");
+
+                pause(USE_MS);               // she uses the item (lab analysis)
+
+                // Detection: does the record still say SHE has it?
+                String holder = item.getHolder();
+                if (!getName().equals(holder)) {
+                    conflicts++;
+                    if (holder == null) {
+                        System.out.println("CONFLICT: " + item.name + " record says nobody has it, but "
+                                + getName() + " still has it");
+                    } else {
+                        System.out.println("CONFLICT: " + item.name + " held by " + getName() + " and "
+                                + holder + " at the same time");
+                    }
+                }
+
+                item.returnItem(getName());
+                logWrites[k]++;
+                System.out.println(getName() + " returned " + item.name);
             }
         }
-    }
-
-    /** Walks one custody log: every OUT must be followed by an IN from the same investigator. */
-    static int countChainBreaks(Evidence e) {
-        int breaks = 0;
-        String current = null;
-        for (CustodyEntry entry : e.custodyLog) {
-            if (entry == null) { breaks++; continue; }                    // slot left empty by a racing add
-            if (entry.action.equals("OUT")) {
-                if (current != null) breaks++;                            // OUT while someone still holds it
-                current = entry.investigator;
-            } else {
-                if (current == null || !current.equals(entry.investigator)) breaks++; // IN by someone who isn't the holder
-                current = null;
-            }
-        }
-        if (current != null) breaks++;                                    // chain ends with the item still out
-        return breaks;
-    }
-
-    static int countEntries(Evidence e) {
-        int n = 0;
-        for (CustodyEntry entry : e.custodyLog) if (entry != null) n++;
-        return n;
     }
 
     public static void main(String[] args) throws InterruptedException {
-        System.out.println("=== " + VERSION + " ===");
-        System.out.println("Investigators=" + INVESTIGATORS + ", rounds each=" + ROUNDS + ", items=" + items.length
-                + ", check->act window=" + CHECK_ACT_WINDOW_MS + " ms, use=" + USE_MS + " ms");
+        if (args.length > 0) investigatorCount = Integer.parseInt(args[0]);
+        if (args.length > 1) windowMs = Integer.parseInt(args[1]);
+        if (args.length > 2) rounds = Integer.parseInt(args[2]);
 
-        Thread[] threads = new Thread[INVESTIGATORS];
-        for (int i = 0; i < INVESTIGATORS; i++) {
-            threads[i] = new Thread(new Investigator(i), "Investigator-" + (i + 1));
-            threads[i].start();
+        int maxEntries = investigatorCount * rounds * 2;   // room for the worst case: every round on the same item
+        items = new Evidence[] {
+            new Evidence("Weapon", maxEntries),
+            new Evidence("DNA Sample", maxEntries),
+            new Evidence("Fingerprint Card", maxEntries)
+        };
+
+        System.out.println("=== EvidenceLockerV1 (no synchronization) ===");
+        System.out.println("Settings: investigators=" + investigatorCount + ", rounds=" + rounds
+                + ", window sleep=" + windowMs + " ms");
+
+        Investigator[] investigators = new Investigator[investigatorCount];
+        for (int i = 0; i < investigatorCount; i++) {
+            investigators[i] = new Investigator(i + 1);
         }
-        startGate.countDown();                       // release everyone at the same moment
-        for (Thread t : threads) t.join();           // wait for all before reading results
+        // Start ALL threads first, then join them all, so they really run at the same time.
+        for (int i = 0; i < investigatorCount; i++) {
+            investigators[i].start();
+        }
+        for (int i = 0; i < investigatorCount; i++) {
+            investigators[i].join();       // wait until every investigator has finished
+        }
 
-        int expectedEntries = INVESTIGATORS * ROUNDS * 2;   // one OUT + one IN per round
-        int foundEntries = 0, chainBreaks = 0;
+        // ---------------- Summary: add up each thread's own counters ----------------
+        int checkouts = 0, refused = 0, conflicts = 0, lostTotal = 0;
+        for (Investigator inv : investigators) {
+            checkouts += inv.checkouts;
+            refused += inv.refused;
+            conflicts += inv.conflicts;
+        }
+
         System.out.println();
-        System.out.println("===== SUMMARY: " + VERSION + " =====");
-        for (Evidence e : items) {
-            int found = countEntries(e);
-            int breaks = countChainBreaks(e);
-            foundEntries += found;
-            chainBreaks += breaks;
-            CustodyEntry last = e.custodyLog.isEmpty() ? null : e.custodyLog.get(e.custodyLog.size() - 1);
-            System.out.println(e.id + " " + e.name + ": custody entries written=" + e.attemptedLogWrites.get()
-                    + ", found=" + found + ", chain breaks=" + breaks + ", last entry=" + last
-                    + ", final status=" + e.status + ", holder=" + e.holder);
-            System.out.println("     first log entries: " + e.custodyLog.subList(0, Math.min(6, e.custodyLog.size())));
+        System.out.println("===== SUMMARY: EvidenceLockerV1 (no synchronization) =====");
+        System.out.println("Settings: investigators=" + investigatorCount + ", rounds=" + rounds
+                + ", window sleep=" + windowMs + " ms");
+        System.out.println("Checkouts: " + checkouts + " successful (expected " + (investigatorCount * rounds) + "), "
+                + refused + " refused attempts (item was taken, retried)");
+        System.out.println("Conflicts (same item held by 2 investigators): " + conflicts);
+        for (int k = 0; k < items.length; k++) {
+            int expected = 0;
+            for (Investigator inv : investigators) expected += inv.logWrites[k];
+            int found = 0;
+            for (String entry : items[k].custodyLog) if (entry != null) found++;
+            int lost = expected - found;
+            lostTotal += lost;
+            System.out.println(items[k].name + ": expected " + expected + " custody entries, found " + found
+                    + ", lost " + lost);
+            String firstEntries = "";
+            for (int j = 0; j < 6 && j < items[k].custodyLog.length; j++) firstEntries += items[k].custodyLog[j] + " | ";
+            System.out.println("   first log entries: " + firstEntries);
         }
-        int lostEntries = expectedEntries - foundEntries;
-
-        System.out.println("Successful checkouts: " + successfulCheckouts.get() + " (expected " + (INVESTIGATORS * ROUNDS) + ")");
-        System.out.println("Refused checkouts (item taken, retried): " + refusals.get());
-        System.out.println("[A1] Same item held by 2+ investigators at once: " + doubleCheckouts.get());
-        System.out.println("[A2] Custody record showed the wrong holder at return: " + wrongHolderOnReturn.get());
-        System.out.println("[A3] Custody entries: expected " + expectedEntries + ", found " + foundEntries
-                + " -> lost " + lostEntries + " (log write exceptions: " + logWriteFailures.get() + ")");
-        System.out.println("[A4] Chain-of-custody breaks (OUT/IN out of order): " + chainBreaks);
-        int total = doubleCheckouts.get() + wrongHolderOnReturn.get() + lostEntries + chainBreaks;
-        System.out.println("TOTAL ANOMALIES: " + total + "  (A1-A4 overlap: one double checkout also causes A2/A4 entries)");
-        System.out.println(total > 0
-                ? "RESULT: RACE CONDITION DETECTED - chain of custody is not reliable."
-                : "RESULT: 0 anomalies in this run.");
+        System.out.println("Lost custody entries: " + lostTotal);
+        if (conflicts + lostTotal > 0) {
+            System.out.println("RESULT: PROBLEMS FOUND - " + conflicts + " conflicts, " + lostTotal + " lost entries");
+        } else {
+            System.out.println("RESULT: no problem appeared in this run");
+        }
     }
 }
