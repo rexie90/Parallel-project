@@ -1,4 +1,4 @@
-# Individual section guide: Remas Alfaqih (Student 4)
+# Individual section guide: Remas Alfageeh (Student 4)
 
 You write the final ~150–200 words yourself, in your own words. This file gives you the facts and questions to help, not the text. The instructor grades it and may question you on any line of your code.
 

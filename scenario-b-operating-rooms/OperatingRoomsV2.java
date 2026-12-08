@@ -1,7 +1,7 @@
 /*
  * Scenario B: Operating Rooms & Surgeons
  * Version 2: WITH synchronization (synchronized blocks + a FIXED global lock order)
- * Author: Remas Alfaqih (Student 4), built on Version 1 by Remas Alahmadi (Student 3)
+ * Author: Remas Alfageeh (Student 4), built on Version 1 by Remas Alahmadi (Student 3)
  *
  * What this program demonstrates:
  *   The same surgeries, rooms, surgeons, settings and detection as Version 1.

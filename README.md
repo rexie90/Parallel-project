@@ -16,7 +16,7 @@ Two scenarios, each with a version without synchronization (V1) and a version wi
 | 1 | Retaj Alsakhri | Evidence Locker V1, cover page, Scenario A description, V1 explanation | `scenario-a-evidence-locker/EvidenceLockerV1.java` |
 | 2 | Salam Hariri | Evidence Locker V2 (Semaphore, LAB10), V2 explanation, why Semaphore | `scenario-a-evidence-locker/EvidenceLockerV2.java` |
 | 3 | Remas Alahmadi | Operating Rooms V1, Scenario B description, V1 explanation | `scenario-b-operating-rooms/OperatingRoomsV1.java` |
-| 4 | Remas Alfaqih | Operating Rooms V2 (synchronized, fixed order), deadlock demo, V2 and deadlock explanation | `scenario-b-operating-rooms/OperatingRoomsV2.java` |
+| 4 | Remas Alfageeh | Operating Rooms V2 (synchronized, fixed order), deadlock demo, V2 and deadlock explanation | `scenario-b-operating-rooms/OperatingRoomsV2.java` |
 | 5 | Raghad Alsharif | Testing of both scenarios, results & comparison, conclusion, report integration, contribution table | `tests/run_all_tests.sh`, `outputs/`, `report/Final_Report.md` |
 
 ## Structure

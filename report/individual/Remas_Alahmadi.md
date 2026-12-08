@@ -30,7 +30,7 @@ For example: **check-then-act on two resources**, or **why V1 cannot deadlock**.
 Guiding questions:
 
 - Why do both surgeries of a pair "book" the same room?
-- How does Remas Alfaqih's V2 make the check and the booking one step?
+- How does Remas Alfageeh's V2 make the check and the booking one step?
 - Why is deadlock impossible in your V1?
 
 ## 3. One technical challenge and how I solved it

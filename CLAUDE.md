@@ -52,10 +52,10 @@ Student	Name	Task	Evidence
 1	Retaj Alsakhri (رتاج الصخري)	Evidence V1 + cover page + Evidence scenario description + V1 explanation	Code + screenshots of the same item checked out twice
 2	Salam Hariri (سلام حريري)	Evidence V2 (Semaphore, as in LAB10) + implementation explanation, technique and why Semaphore	Code before/after with changes explained
 3	Remas Alahmadi (ريماس الأحمدي)	Operating Rooms V1 + scenario description + V1 explanation	Code + double-booking screenshots
-4	Remas Alfaqih (ريماس الفقيه)	Operating Rooms V2 (synchronized, fixed order) + deadlock demo + implementation explanation + Deadlock explanation/fix	Code before/after + Deadlock explanation
+4	Remas Alfageeh (ريماس الفقيه)	Operating Rooms V2 (synchronized, fixed order) + deadlock demo + implementation explanation + Deadlock explanation/fix	Code before/after + Deadlock explanation
 5	Raghad Alsharif (رغد الشريف)	Testing & analysis of both: run all 4 many times, vary thread count and Thread.sleep(); Results & Comparison, Conclusion, report integration, contribution table	Test-case table + screenshots + before/after comparison
 
-Two students are named Remas: always write "Remas Alahmadi" and "Remas Alfaqih" in full.
+Two students are named Remas: always write "Remas Alahmadi" and "Remas Alfageeh" in full.
 
 Each student writes her own individual section; Student 5 integrates, not writes them.
 

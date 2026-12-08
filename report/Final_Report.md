@@ -9,7 +9,7 @@
 | 1 | Retaj Alsakhri | [University ID] |
 | 2 | Salam Hariri | [University ID] |
 | 3 | Remas Alahmadi | [University ID] |
-| 4 | Remas Alfaqih | [University ID] |
+| 4 | Remas Alfageeh | [University ID] |
 | 5 | Raghad Alsharif | [University ID] |
 
 ---
@@ -164,7 +164,7 @@ boolean book() {
 - **Detection.** At the end of its operation, `finish()` checks whether `room.currentSurgery` and `surgeon.currentSurgery` are still its own name. If not, it prints `DOUBLE BOOKING: OR-1 used by S2 and S1` and counts it.
 - **No deadlock in V1.** V1 contains no locks, so it cannot deadlock; its problem is only the race.
 
-### 2.4 Scenario B, Version 2: synchronized + fixed lock order (`OperatingRoomsV2.java`, Remas Alfaqih)
+### 2.4 Scenario B, Version 2: synchronized + fixed lock order (`OperatingRoomsV2.java`, Remas Alfageeh)
 
 **Technique.** `synchronized` blocks on the shared objects, as in LAB11 (`synchronized (this) { … }`), with a fixed global lock order.
 
@@ -338,7 +338,7 @@ We do not claim the problem appeared in these runs. It still exists, for these r
 | Retaj Alsakhri | Evidence Locker V1, cover page, Scenario A description, V1 explanation | `EvidenceLockerV1.java` (Evidence, Investigator, detection of conflicts and lost entries); cover page; sections 1.1 and 2.1 | Code excerpts of `tryCheckOut()` and `addLog()`; screenshots of `CONFLICT` lines and the V1 summary; `outputs/A-V1-*.txt` |
 | Salam Hariri | Evidence Locker V2 (Semaphore, LAB10), V2 explanation, why Semaphore | `EvidenceLockerV2.java` (`mutex`, `grab()`, `release()`, protected `tryCheckOut()`, `returnItem()`, `getHolder()`); section 2.2 | Before/after code (`diff -w EvidenceLockerV1.java EvidenceLockerV2.java`) with changes explained; screenshot of the V2 summary with 0 conflicts |
 | Remas Alahmadi | Operating Rooms V1, Scenario B description, V1 explanation | `OperatingRoomsV1.java` (Resource, Surgery, `book()`, `finish()`, double-booking detection); sections 1.2 and 2.3 | Code excerpt of `book()`; screenshots of `DOUBLE BOOKING` lines and the V1 summary; `outputs/B-V1-*.txt` |
-| Remas Alfaqih | Operating Rooms V2 (synchronized, fixed order), deadlock demo, V2 and deadlock explanation | `OperatingRoomsV2.java` (nested `synchronized` in fixed order, naive-order mode, deadlock monitor); section 2.4 with Coffman conditions | Before/after code (`diff -w OperatingRoomsV1.java OperatingRoomsV2.java`); deadlock screenshot and explanation; `outputs/B-V2-deadlock-*.txt` |
+| Remas Alfageeh | Operating Rooms V2 (synchronized, fixed order), deadlock demo, V2 and deadlock explanation | `OperatingRoomsV2.java` (nested `synchronized` in fixed order, naive-order mode, deadlock monitor); section 2.4 with Coffman conditions | Before/after code (`diff -w OperatingRoomsV1.java OperatingRoomsV2.java`); deadlock screenshot and explanation; `outputs/B-V2-deadlock-*.txt` |
 | Raghad Alsharif | Testing and analysis of both scenarios, results & comparison, conclusion, report integration, contribution table | `tests/run_all_tests.sh`; 64 saved runs in `outputs/`; sections 3 and 4; integration of the report and this table | Test-case table (3.1); before/after tables (3.2, 3.3); `outputs/test-summary.txt`; screenshots of the test runs |
 
 ### 5.1 Retaj Alsakhri
@@ -353,9 +353,9 @@ We do not claim the problem appeared in these runs. It still exists, for these r
 
 [~150–200 words written by Remas Alahmadi: (1) my actual contribution with evidence, (2) one synchronization concept and how it fixed the problem, (3) one technical challenge and how I solved it]
 
-### 5.4 Remas Alfaqih
+### 5.4 Remas Alfageeh
 
-[~150–200 words written by Remas Alfaqih: (1) my actual contribution with evidence, (2) one synchronization concept and how it fixed the problem, (3) one technical challenge and how I solved it]
+[~150–200 words written by Remas Alfageeh: (1) my actual contribution with evidence, (2) one synchronization concept and how it fixed the problem, (3) one technical challenge and how I solved it]
 
 ### 5.5 Raghad Alsharif
 
